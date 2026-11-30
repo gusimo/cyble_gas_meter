@@ -132,6 +132,7 @@ Ideen für die Zukunft:
 - automatische Kalibrierung (Min/Max lernen)
 - Durchfluss-Sensor (m³/h)
 - Variante für ESP-IDF statt Arduino
+- Ein besseres Gehäuse von einem talentierteren Designer
 
 ## 🤖 Transparenzhinweis: KI-Unterstützung
 
