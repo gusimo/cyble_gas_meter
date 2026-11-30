@@ -1,0 +1,88 @@
+# =============================================================================
+#  Gaszähler-Leser mit Seeed XIAO ESP32-S3 + Grove LDC1612
+#  https://github.com/DEIN-GITHUB-NAME/gaszaehler-ldc1612
+#
+#  Anleitung: docs/anleitung.md   ·   Kalibrierung: docs/kalibrierung.md
+# =============================================================================
+
+esphome:
+  name: gaszaehler
+  friendly_name: Gaszähler
+
+# Die Komponente wird direkt aus dem GitHub-Repository geladen.
+# Für lokale Entwicklung stattdessen:
+#   - source:
+#       type: local
+#       path: ../components
+external_components:
+  - source: github://DEIN-GITHUB-NAME/gaszaehler-ldc1612@main
+    components: [ seeed_ldc1612 ]
+
+esp32:
+  variant: esp32s3
+  flash_size: 8MB
+  framework:
+    type: arduino
+
+logger:
+  # DEBUG ist für die Kalibrierung nötig (Log-Zeilen "Rohwert: ...").
+  # Wenn alles läuft, kannst du auf INFO zurückstellen.
+  level: DEBUG
+
+# HINWEIS: Es gibt hier bewusst KEINEN globalen `i2c:`-Block.
+# Der Seeed-Treiber nutzt direkt die Arduino-`Wire`-Bibliothek und verwaltet
+# den Bus selbst. Ein zusätzlicher ESPHome-`i2c:`-Block würde einen zweiten
+# I²C-Master auf denselben Pins erzeugen und die Initialisierung stören.
+# Die Pins werden stattdessen direkt am Sensor gesetzt.
+
+sensor:
+  - platform: seeed_ldc1612
+    id: gas_meter
+    name: "Gaszähler Stand"
+    unit_of_measurement: "m³"
+    accuracy_decimals: 2
+    icon: "mdi:fire"
+    device_class: gas
+    state_class: total_increasing
+
+    # I²C-Pins (XIAO ESP32-S3: D4 = GPIO5 = SDA, D5 = GPIO6 = SCL)
+    sda: 5
+    scl: 6
+
+    # Volumen pro Umdrehung der letzten Zählwerksrolle.
+    # Steht auf dem Typenschild deines Zählers (z. B. "1 Imp = 0,01 m³").
+    volume_per_pulse: 0.01
+
+    # Hysterese-Schwellen für den Rohwert – MÜSSEN für jeden Aufbau
+    # kalibriert werden, siehe docs/kalibrierung.md.
+    # Metall-Target an der Spule -> Rohwert STEIGT.
+    #   threshold_high: Überschreiten = Impuls wird gezählt
+    #   threshold_low:  Unterschreiten = Zähler ist wieder "scharf"
+    # Beispielwerte vom Prototyp: Ruhe ~43.353.000, Spitze ~43.474.000
+    threshold_low: 43400000
+    threshold_high: 43450000
+
+api:
+  encryption:
+    key: !secret api_encryption_key
+  # Aktion zum Setzen des Zählerstands aus Home Assistant heraus:
+  # Entwicklerwerkzeuge -> Aktionen -> "ESPHome: gaszaehler_set_gas_meter_reading"
+  actions:
+    - action: set_gas_meter_reading
+      variables:
+        value: float
+      then:
+        - lambda: |-
+            id(gas_meter).set_total(value);
+
+ota:
+  - platform: esphome
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: "Gaszaehler Fallback"
+    password: !secret fallback_ap_password
+
+captive_portal:

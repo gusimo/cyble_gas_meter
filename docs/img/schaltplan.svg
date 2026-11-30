@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 440" width="840" height="440" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <title>Schaltplan: Seeed XIAO ESP32-S3 an Grove LDC1612</title>
+  <rect width="840" height="440" fill="#ffffff"/>
+
+  <!-- USB-Netzteil -->
+  <rect x="20" y="170" width="110" height="70" rx="8" fill="#f2f2f2" stroke="#333" stroke-width="2"/>
+  <text x="75" y="200" text-anchor="middle" font-weight="bold">USB-Netzteil</text>
+  <text x="75" y="220" text-anchor="middle" font-size="12">5 V, ≥ 500 mA</text>
+  <line x1="130" y1="205" x2="200" y2="205" stroke="#333" stroke-width="3"/>
+  <text x="165" y="195" text-anchor="middle" font-size="12">USB-C</text>
+
+  <!-- XIAO ESP32-S3 -->
+  <rect x="200" y="60" width="200" height="300" rx="10" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="300" y="90" text-anchor="middle" font-weight="bold" font-size="16">Seeed XIAO</text>
+  <text x="300" y="110" text-anchor="middle" font-weight="bold" font-size="16">ESP32-S3</text>
+
+  <g font-size="13">
+    <circle cx="400" cy="160" r="5" fill="#1f5fa8"/><text x="390" y="165" text-anchor="end">3V3</text>
+    <circle cx="400" cy="210" r="5" fill="#1f5fa8"/><text x="390" y="215" text-anchor="end">GND</text>
+    <circle cx="400" cy="260" r="5" fill="#1f5fa8"/><text x="390" y="265" text-anchor="end">D4 / GPIO5 (SDA)</text>
+    <circle cx="400" cy="310" r="5" fill="#1f5fa8"/><text x="390" y="315" text-anchor="end">D5 / GPIO6 (SCL)</text>
+  </g>
+
+  <!-- Leitungen (Grove-Farben) -->
+  <line x1="405" y1="160" x2="560" y2="160" stroke="#d62728" stroke-width="4"/>
+  <line x1="405" y1="210" x2="560" y2="210" stroke="#111111" stroke-width="4"/>
+  <line x1="405" y1="260" x2="560" y2="260" stroke="#9a9a9a" stroke-width="4"/>
+  <line x1="405" y1="310" x2="560" y2="310" stroke="#e5b800" stroke-width="4"/>
+  <g font-size="12" fill="#333">
+    <text x="482" y="152" text-anchor="middle">rot</text>
+    <text x="482" y="202" text-anchor="middle">schwarz</text>
+    <text x="482" y="252" text-anchor="middle">weiß</text>
+    <text x="482" y="302" text-anchor="middle">gelb</text>
+  </g>
+
+  <!-- Grove LDC1612 -->
+  <rect x="560" y="110" width="200" height="245" rx="10" fill="#eaf6ea" stroke="#2c8a2c" stroke-width="2"/>
+  <text x="660" y="140" text-anchor="middle" font-weight="bold" font-size="16">Grove LDC1612</text>
+  <g font-size="13">
+    <circle cx="560" cy="160" r="5" fill="#2c8a2c"/><text x="572" y="165">VCC</text>
+    <circle cx="560" cy="210" r="5" fill="#2c8a2c"/><text x="572" y="215">GND</text>
+    <circle cx="560" cy="260" r="5" fill="#2c8a2c"/><text x="572" y="265">SDA</text>
+    <circle cx="560" cy="310" r="5" fill="#2c8a2c"/><text x="572" y="315">SCL</text>
+  </g>
+  <text x="660" y="330" text-anchor="middle" font-size="11" fill="#2c8a2c">Pull-ups 4,7 kΩ</text>
+  <text x="660" y="343" text-anchor="middle" font-size="11" fill="#2c8a2c">bereits auf dem Modul</text>
+  <text x="745" y="235" text-anchor="end" font-size="13">CH0</text>
+
+  <!-- Spule -->
+  <line x1="760" y1="230" x2="790" y2="230" stroke="#333" stroke-width="2"/>
+  <path d="M790 230 v20 q14 6 0 12 q14 6 0 12 q14 6 0 12 q14 6 0 12 v20" fill="none" stroke="#b5651d" stroke-width="3"/>
+  <text x="790" y="345" text-anchor="middle" font-size="12">Spule</text>
+
+  <!-- Zählwerk -->
+  <rect x="560" y="380" width="250" height="44" rx="6" fill="#fff4e5" stroke="#b5651d" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="685" y="400" text-anchor="middle" font-size="12">letzte Zählwerksrolle mit Metall-Target</text>
+  <text x="685" y="416" text-anchor="middle" font-size="12">(berührungslos, wenige mm Abstand)</text>
+  <line x1="790" y1="350" x2="790" y2="378" stroke="#b5651d" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <text x="20" y="420" font-size="12" fill="#555">Keine weiteren Bauteile nötig. Verbindung per Grove-Kabel oder 4 Litzen.</text>
+</svg>
