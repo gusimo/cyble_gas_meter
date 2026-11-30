@@ -133,6 +133,18 @@ Ideen für die Zukunft:
 - Durchfluss-Sensor (m³/h)
 - Variante für ESP-IDF statt Arduino
 
+## 🤖 Transparenzhinweis: KI-Unterstützung
+
+Diese Dokumentation (README, Anleitungen, Schaltplan-Grafik, Rechtshinweise)
+wurde **mit Unterstützung von KI** erstellt, mit Claude von Anthropic. Grundlage
+waren die Notizen, der Prototyp und der Code des Autors. Auch einzelne
+Verbesserungen an der ESPHome-Komponente (z. B. das Setzen des Zählerstands)
+sind KI-gestützt entstanden.
+
+KI kann Fehler machen. Wenn dir etwas falsch, unklar oder
+widersprüchlich vorkommt, eröffne bitte ein Issue. Die Rechtshinweise sind
+keine Rechtsberatung.
+
 ## Lizenz
 
 | Teil | Lizenz |

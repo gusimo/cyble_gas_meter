@@ -70,3 +70,7 @@ Eröffne ein Issue mit:
 - Zählertyp (ohne Zählernummer)
 - deiner YAML (**ohne Secrets!**)
 - einem Log-Ausschnitt über 2–3 Umdrehungen
+
+---
+
+<sub>🤖 Diese Seite wurde mit KI-Unterstützung erstellt. Fehler gefunden? Bitte ein Issue eröffnen. Mehr dazu im [Transparenzhinweis](../README.md#-transparenzhinweis-ki-unterstützung).</sub>

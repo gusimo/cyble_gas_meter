@@ -35,3 +35,7 @@ Der Treiber startet den I²C-Bus in `init()` mit `Wire.begin()` ohne Pins.
 Deshalb ruft die Komponente `init()` **nicht** auf, sondern startet den Bus
 selbst mit den konfigurierten Pins. Aus demselben Grund darf in der YAML kein
 globaler `i2c:`-Block stehen.
+
+---
+
+<sub>🤖 Diese Seite wurde mit KI-Unterstützung erstellt. Fehler gefunden? Bitte ein Issue eröffnen. Mehr dazu im [Transparenzhinweis](../../README.md#-transparenzhinweis-ki-unterstützung).</sub>

@@ -28,3 +28,7 @@ Schön, dass du helfen willst! Besonders willkommen sind:
 Mit einem Pull Request stimmst du zu, dass dein Beitrag unter den Lizenzen
 dieses Repositories veröffentlicht wird: Code unter GPL-3.0-or-later, Doku und 3D-Modelle
 unter CC BY-SA 4.0.
+
+---
+
+<sub>🤖 Diese Seite wurde mit KI-Unterstützung erstellt. Fehler gefunden? Bitte ein Issue eröffnen. Mehr dazu im [Transparenzhinweis](README.md#-transparenzhinweis-ki-unterstützung).</sub>

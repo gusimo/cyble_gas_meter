@@ -46,3 +46,7 @@ Die 3D-Modelle stehen unter
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de):
 Du darfst sie nutzen, verändern und weitergeben, auch kommerziell, solange du
 den Urheber nennst und Änderungen unter derselben Lizenz teilst.
+
+---
+
+<sub>🤖 Diese Seite wurde mit KI-Unterstützung erstellt. Fehler gefunden? Bitte ein Issue eröffnen. Mehr dazu im [Transparenzhinweis](../README.md#-transparenzhinweis-ki-unterstützung).</sub>

@@ -36,3 +36,7 @@ ihren jeweiligen Inhabern. Sie werden nur genannt, um Kompatibilität bzw.
 verwendete Bauteile zu beschreiben. Dieses Projekt steht in **keiner**
 Verbindung zu diesen Inhabern und wird von ihnen weder unterstützt noch
 geprüft.
+
+---
+
+<sub>🤖 Diese Seite wurde mit KI-Unterstützung erstellt. Fehler gefunden? Bitte ein Issue eröffnen. Mehr dazu im [Transparenzhinweis](README.md#-transparenzhinweis-ki-unterstützung).</sub>

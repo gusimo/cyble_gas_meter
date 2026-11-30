@@ -288,3 +288,7 @@ ESPHome spricht nicht nur die Home-Assistant-API:
 Fertig! Wenn etwas hakt: [Fehlersuche](fehlersuche.md). Wenn alles läuft:
 Erzähl es im Issue-Tracker, damit die [Kompatibilitätsliste](../README.md#kompatibilität)
 wächst.
+
+---
+
+<sub>🤖 Diese Seite wurde mit KI-Unterstützung erstellt. Fehler gefunden? Bitte ein Issue eröffnen. Mehr dazu im [Transparenzhinweis](../README.md#-transparenzhinweis-ki-unterstützung).</sub>

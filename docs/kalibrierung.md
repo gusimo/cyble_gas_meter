@@ -77,3 +77,7 @@ Assistant. Weicht die *Differenz* ab, stimmt etwas mit den Schwellen oder
 | HA zählt **zu wenig** | Spitze erreicht `threshold_high` nicht immer | `threshold_high` senken, Spule näher ans Target |
 | HA zählt **gar nicht** | Rohwert fällt nie unter `threshold_low` | `threshold_low` erhöhen (muss über dem Ruhewert liegen) |
 | Faktor 10 daneben | falscher Impulswert | `volume_per_pulse` mit Typenschild abgleichen |
+
+---
+
+<sub>🤖 Diese Seite wurde mit KI-Unterstützung erstellt. Fehler gefunden? Bitte ein Issue eröffnen. Mehr dazu im [Transparenzhinweis](../README.md#-transparenzhinweis-ki-unterstützung).</sub>

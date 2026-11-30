@@ -108,3 +108,7 @@ Verbrauchsdaten können Rückschlüsse auf Anwesenheit und Gewohnheiten zulassen
 Die Daten bleiben in deinem lokalen Netz, solange du sie nicht selbst
 weiterleitest. Wenn du Logs, Screenshots oder Fotos in Issues teilst, entferne
 die **Zählernummer** und deine **Secrets** (WLAN, API-Schlüssel).
+
+---
+
+<sub>🤖 Diese Seite wurde mit KI-Unterstützung erstellt. Fehler gefunden? Bitte ein Issue eröffnen. Mehr dazu im [Transparenzhinweis](../README.md#-transparenzhinweis-ki-unterstützung).</sub>
