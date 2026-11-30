@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# ESPHome
+.esphome/
+**/.esphome/
+secrets.yaml
+
+# Alte, lokale Arbeitsdateien (enthalten u. a. echte Schlüssel) – nicht veröffentlichen
+code/
+infos.md
+
+# Editoren
+.vscode/
+.idea/
+*.swp
